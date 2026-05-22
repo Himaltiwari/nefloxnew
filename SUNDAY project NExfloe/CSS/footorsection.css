@@ -1,0 +1,84 @@
+/* this is all about the footer ================================================================= */
+.footer{
+    display: grid;
+    justify-items: center;
+    align-content: center;
+    grid-template-columns: repeat(3,1fr);
+    gap: 2rem;
+    background-color: rgb(37, 37, 37);
+    padding: 50px 30px;
+}/* himal tiwari */
+.footer-components h3{
+    color: #00d1c6;
+    font-family: 'Lato',sans-serif;
+    font-size: 1.2rem;
+}/* himal tiwari */
+.footer-components p{
+    margin: 20px auto;
+    color: #fff;
+    font-family: 'Lato',sans-serif;
+    font-size: 1.2rem;
+    font-weight: 600;
+}/* himal tiwari */
+.footer-components div.social-media{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}/* himal tiwari */
+.footer-components div.social-media a{
+    font-size: 1.1rem;
+    color: #fff;
+}
+.footer-components ul.quick-links{
+    padding: 20px 0;
+}
+.footer-components ul.quick-links li{
+    padding: 10px;
+}/* himal tiwari */
+.footer-components ul.quick-links li a{
+    color: #fff;
+}/* himal tiwari */
+.footer-components ul.quick-links li a {
+    color: #fff;
+    font-family: 'Lato',sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 0 10px;
+}/* himal tiwari */
+.rights-marks-info{
+    background-color: black;
+    padding: 30px;
+}
+/* himal tiwari */
+.rights-marks-info p{
+    color: white;
+    text-align: center;
+    font-family: 'Roboto',sans-serif;
+}
+/* ==================responsive ========================================================================= */
+@media screen and (max-width: 900px) {
+    .footer{
+    gap: 1rem;
+    padding: 50px 20px;
+}
+}/* himal tiwari */
+@media screen and (max-width: 768px) {
+    .footer{
+    display: grid;
+    justify-items: center;
+    align-content: center;
+    grid-template-columns: repeat(1,1fr);
+    gap: 2rem;
+    padding: 50px 30px;
+}
+.footer-components h3{
+    text-align:center;
+}
+}/* himal tiwari */
+.quick-links{
+    list-style: none;
+}/* himal tiwari */
+.quick-links li a{
+    text-decoration: none;
+}
